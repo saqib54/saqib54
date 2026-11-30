@@ -13,16 +13,26 @@
 
 ---
 ## VIST MY PORTFOLIO: https://saqibtech.space/
+## 🏆 GLOBAL RECOGNITION
+
+### 🌍 CLC GLOBAL STUDENT 2026
+**🏅 TOP 100 STUDENTS AWARD WINNER**
+
+Recognized among the Top 100 Students globally through CLC Global Student 2026.
+
+---
 
 ## 🧠 About Me
 
-- 🎓 BSCS student at **UMT Sialkot Campus** — CGPA 3.7
+- 🎓 BSCS Student at **UMT Sialkot Campus** — CGPA 3.7
 - 🤖 Technical Lead of **Team CIRO**, building multi-agent AI systems for real-world crisis response
-- 🏆 **3rd Place — Google AI Sekho National Hackathon 2026** (Google Antigravity Hackathon)
-- 🧬 Deep interest in **Generative AI, LLM agents, and applied ML**
-- 🌐 **Full-Stack Developer** — building end-to-end web & Android apps
-- 🦾 Hands-on hardware builder — EEG-based prosthetics, robotics, embedded systems
-- 💬 Team player who leads from the front — communication + execution
+- 🌍 **CLC GLOBAL STUDENT 2026 — TOP 100 STUDENTS AWARD WINNER**
+- 🥉 3rd Place — Google AI Seekho National Hackathon 2026 (Google Antigravity Hackathon)
+- ☁️ Alibaba Cloud Hackathon — Regional Qualifier
+- 🧬 Deep interest in **Generative AI, LLM Agents, and Applied ML**
+- 🌐 Full-Stack Developer — building end-to-end web and Android applications
+- 🦾 Hands-on hardware builder — EEG-based prosthetics, robotics, and embedded systems
+- 💬 Team player who leads from the front — communication, collaboration, and execution
 
 ---
 
@@ -30,14 +40,16 @@
 
 ### 🌐 CIRO — Crisis Intelligence & Response Orchestrator
 A multi-agent AI system that detects and responds to crisis events in real time by fusing social media signals, weather APIs, and traffic data.
-- 🥉 3rd Place — Google AI Sekho National Hackathon 2026
+
+- 🥉 3rd Place — Google AI Seekho National Hackathon 2026
 - ✅ Advanced to Regional Finals
-- 🛠️ Multi-agent orchestration, real-time data pipelines, GenAI reasoning
+- 🛠️ Multi-agent orchestration, real-time data pipelines, and GenAI reasoning
 
 ### 🧠 NeuroLink Arm — Brain-Controlled Prosthetic
 A low-cost EEG-based prosthetic arm using TGAM/ThinkGear sensors, ESP32, Bluetooth, and servo motors — pitched at NIC Sialkot for incubation.
-- 🎤 3-minute investor pitch + 10-slide deck
-- 🔩 Hardware: EEG sensors, ESP32, servos, Bluetooth control
+
+- 🎤 3-minute investor pitch + 10-slide presentation deck
+- 🔩 Hardware: EEG sensors, ESP32, servos, and Bluetooth control
 
 ### 🎓 VeriLearn AI — Academic Authenticity Evaluator
 Built with a 6-person team for UMT's CREATE X AI App Competition — an AI-powered tool to evaluate academic authenticity and detect AI-generated content.
@@ -47,6 +59,11 @@ Custom robotic arm project combining STL-modeled components, servo mechanics, an
 
 ---
 
+## 🏅 Other Achievements
+
+- 🥉 3rd Place — Google AI Seekho National Hackathon 2026
+- ☁️ Alibaba Cloud Hackathon — Regional Qualifier
+- 🚀 Regional Finals — Google AI Seekho National Hackathon 2026
 ## 🚀 Tech Stack
 
 <p align="center">
